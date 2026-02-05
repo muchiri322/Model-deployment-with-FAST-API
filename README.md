@@ -1,4 +1,4 @@
-# Model-deployment-with-FAST-API
+# Unsupervised learning Model-deployment-with-FAST-API
 # Store Clustering Project
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
